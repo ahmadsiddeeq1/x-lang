@@ -1,0 +1,62 @@
+[
+ {
+  "task": "Clinic app",
+  "side": "X",
+  "label": "Clinic app in X (blind)",
+  "transcript": "3e53859d-41a6-477f-b93b-a64a0ced3755/subagents/agent-ad0d939cba6ad91ed.jsonl",
+  "dir": "blind-test/clinic",
+  "note": "stopped by the usage limit after writing src/app.x and resumed about 3 hours later, so its cache had expired"
+ },
+ {
+  "task": "Trendify comments",
+  "side": "X",
+  "label": "Trendify comments in X (blind)",
+  "transcript": "263b4f60-4c22-4681-a55d-64e1fa6b89f0/subagents/agent-a391c1f011637bffc.jsonl",
+  "dir": "blind-test/trendify-comments",
+  "skip": [
+   "src/app.x",
+   "src/externs.x"
+  ],
+  "note": "a second attempt with the same brief; the first was stopped twice by the usage limit before writing anything and is not counted"
+ },
+ {
+  "task": "Clinic app",
+  "side": "Laravel + Flutter",
+  "label": "Clinic app in Laravel + Flutter (control, first attempt)",
+  "transcript": "263b4f60-4c22-4681-a55d-64e1fa6b89f0/subagents/agent-a907bf37a21a7a0c5.jsonl",
+  "dir": "control/clinic",
+  "counted": false,
+  "note": "looped: each reply was 128,000 tokens of thinking, hit the output cap and was thrown away, so the agent started over; stopped when the app's process exited, with nothing written"
+ },
+ {
+  "task": "Trendify comments",
+  "side": "Laravel + Flutter",
+  "label": "Trendify comments in Laravel + Flutter (control, first attempt)",
+  "transcript": "263b4f60-4c22-4681-a55d-64e1fa6b89f0/subagents/agent-aeaae45d2e19db7ce.jsonl",
+  "dir": "control/trendify-comments",
+  "skip": [
+   "existing"
+  ],
+  "counted": false,
+  "note": "looped: each reply was 128,000 tokens of thinking, hit the output cap and was thrown away, so the agent started over; stopped when the app's process exited, with nothing written"
+ },
+ {
+  "task": "Clinic app",
+  "side": "Laravel + Flutter",
+  "label": "Clinic app in Laravel + Flutter (control)",
+  "transcript": "dee0380c-11b2-4288-9f5b-985b619a8adf/subagents/agent-a058602135eaa365d.jsonl",
+  "dir": "control/clinic",
+  "note": "the brief adds rule 6 (write each file as soon as it is worked out; a reply holds about 128,000 tokens)"
+ },
+ {
+  "task": "Trendify comments",
+  "side": "Laravel + Flutter",
+  "label": "Trendify comments in Laravel + Flutter (control)",
+  "transcript": "dee0380c-11b2-4288-9f5b-985b619a8adf/subagents/agent-a1b1a992570e337cf.jsonl",
+  "dir": "control/trendify-comments",
+  "skip": [
+   "existing"
+  ],
+  "note": "the brief adds rule 6 (write each file as soon as it is worked out; a reply holds about 128,000 tokens)"
+ }
+]

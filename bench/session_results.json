@@ -1,0 +1,1107 @@
+{
+ "weights": {
+  "in": 1.0,
+  "cw5": 1.25,
+  "cw1h": 2.0,
+  "cr": 0.1,
+  "out": 5.0
+ },
+ "runs": [
+  {
+   "task": "Clinic app",
+   "side": "X",
+   "label": "Clinic app in X (blind)",
+   "counted": true,
+   "usage": {
+    "calls": 8,
+    "tool_calls": 10,
+    "in": 16,
+    "cw5": 236525,
+    "cw1h": 0,
+    "cr": 879256,
+    "out": 113309,
+    "think": 105910,
+    "cache_write": 236525,
+    "processed": 1229106,
+    "cost": 950143,
+    "cost_output_share": 0.596,
+    "final_context": 181497,
+    "active_minutes": 16.1,
+    "paused_minutes": 142.9,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 45191,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 104,
+      "think": 18,
+      "tools": 1,
+      "time": "2026-12-08T17:24:58.262000+00:00",
+      "context": 45297
+     },
+     {
+      "in": 2,
+      "cw5": 17955,
+      "cw1h": 0,
+      "cr": 45191,
+      "out": 100571,
+      "think": 100353,
+      "tools": 1,
+      "time": "2026-12-08T17:39:10.616000+00:00",
+      "context": 163719
+     },
+     {
+      "in": 2,
+      "cw5": 164947,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 904,
+      "think": 208,
+      "tools": 1,
+      "time": "2026-12-08T20:02:11.582000+00:00",
+      "context": 165853
+     },
+     {
+      "in": 2,
+      "cw5": 963,
+      "cw1h": 0,
+      "cr": 164947,
+      "out": 879,
+      "think": 8,
+      "tools": 1,
+      "time": "2026-12-08T20:02:18.294000+00:00",
+      "context": 166791
+     },
+     {
+      "in": 2,
+      "cw5": 938,
+      "cw1h": 0,
+      "cr": 165910,
+      "out": 550,
+      "think": 0,
+      "tools": 1,
+      "time": "2026-12-08T20:02:25.678000+00:00",
+      "context": 167400
+     },
+     {
+      "in": 2,
+      "cw5": 610,
+      "cw1h": 0,
+      "cr": 166848,
+      "out": 1384,
+      "think": 8,
+      "tools": 1,
+      "time": "2026-12-08T20:02:31.050000+00:00",
+      "context": 168844
+     },
+     {
+      "in": 2,
+      "cw5": 1444,
+      "cw1h": 0,
+      "cr": 167458,
+      "out": 801,
+      "think": 475,
+      "tools": 4,
+      "time": "2026-12-08T20:02:45.613000+00:00",
+      "context": 169705
+     },
+     {
+      "in": 2,
+      "cw5": 4477,
+      "cw1h": 0,
+      "cr": 168902,
+      "out": 8116,
+      "think": 4840,
+      "tools": 0,
+      "time": "2026-12-08T20:03:32.705000+00:00",
+      "context": 181497
+     }
+    ]
+   },
+   "code": {
+    "files": 5,
+    "lines": 270,
+    "o200k_base": 2070,
+    "cl100k_base": 2084
+   },
+   "files_written": [
+    "blind-test/clinic/src/admin.x",
+    "blind-test/clinic/src/api.x",
+    "blind-test/clinic/src/app.x",
+    "blind-test/clinic/src/models.x",
+    "blind-test/clinic/src/screens.x"
+   ],
+   "note": "stopped by the usage limit after writing src/app.x and resumed about 3 hours later, so its cache had expired"
+  },
+  {
+   "task": "Trendify comments",
+   "side": "X",
+   "label": "Trendify comments in X (blind)",
+   "counted": true,
+   "usage": {
+    "calls": 4,
+    "tool_calls": 4,
+    "in": 10,
+    "cw5": 263972,
+    "cw1h": 0,
+    "cr": 237918,
+    "out": 140042,
+    "think": 130980,
+    "cache_write": 263972,
+    "processed": 641942,
+    "cost": 1053977,
+    "cost_output_share": 0.664,
+    "final_context": 203100,
+    "active_minutes": 18.7,
+    "paused_minutes": 0.0,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 47234,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 268,
+      "think": 21,
+      "tools": 3,
+      "time": "2026-12-08T20:08:33.486000+00:00",
+      "context": 47504
+     },
+     {
+      "in": 2,
+      "cw5": 15975,
+      "cw1h": 0,
+      "cr": 47234,
+      "out": 127412,
+      "think": 123215,
+      "tools": 1,
+      "time": "2026-12-08T20:25:12.778000+00:00",
+      "context": 190623
+     },
+     {
+      "in": 2,
+      "cw5": 190684,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 10029,
+      "think": 7744,
+      "tools": 0,
+      "time": "2026-12-08T20:26:47.583000+00:00",
+      "context": 200715
+     },
+     {
+      "in": 4,
+      "cw5": 10079,
+      "cw1h": 0,
+      "cr": 190684,
+      "out": 2333,
+      "think": 0,
+      "tools": 0,
+      "time": "2026-12-08T20:27:14.339000+00:00",
+      "context": 203100
+     }
+    ]
+   },
+   "code": {
+    "files": 1,
+    "lines": 231,
+    "o200k_base": 2684,
+    "cl100k_base": 2687
+   },
+   "files_written": [
+    "blind-test/trendify-comments/src/comments.x"
+   ],
+   "note": "a second attempt with the same brief; the first was stopped twice by the usage limit before writing anything and is not counted"
+  },
+  {
+   "task": "Clinic app",
+   "side": "Laravel + Flutter",
+   "label": "Clinic app in Laravel + Flutter (control, first attempt)",
+   "counted": false,
+   "usage": {
+    "calls": 2,
+    "tool_calls": 0,
+    "in": 4,
+    "cw5": 59626,
+    "cw1h": 0,
+    "cr": 31266,
+    "out": 256000,
+    "think": 256000,
+    "cache_write": 59626,
+    "processed": 346896,
+    "cost": 1357663,
+    "cost_output_share": 0.943,
+    "final_context": 173507,
+    "active_minutes": 35.2,
+    "paused_minutes": 0.0,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 45387,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 128000,
+      "think": 128000,
+      "tools": 0,
+      "time": "2026-12-08T21:01:48.010000+00:00",
+      "context": 173389
+     },
+     {
+      "in": 2,
+      "cw5": 14239,
+      "cw1h": 0,
+      "cr": 31266,
+      "out": 128000,
+      "think": 128000,
+      "tools": 0,
+      "time": "2026-12-08T21:19:04.056000+00:00",
+      "context": 173507
+     }
+    ]
+   },
+   "code": {
+    "files": 0,
+    "lines": 0,
+    "o200k_base": 0,
+    "cl100k_base": 0
+   },
+   "files_written": [],
+   "note": "looped: each reply was 128,000 tokens of thinking, hit the output cap and was thrown away, so the agent started over; stopped when the app's process exited, with nothing written"
+  },
+  {
+   "task": "Trendify comments",
+   "side": "Laravel + Flutter",
+   "label": "Trendify comments in Laravel + Flutter (control, first attempt)",
+   "counted": false,
+   "usage": {
+    "calls": 3,
+    "tool_calls": 2,
+    "in": 6,
+    "cw5": 109860,
+    "cw1h": 0,
+    "cr": 47579,
+    "out": 256188,
+    "think": 256019,
+    "cache_write": 109860,
+    "processed": 413633,
+    "cost": 1423029,
+    "cost_output_share": 0.9,
+    "final_context": 182992,
+    "active_minutes": 33.8,
+    "paused_minutes": 0.0,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 47579,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 188,
+      "think": 19,
+      "tools": 2,
+      "time": "2026-12-08T20:43:56.533000+00:00",
+      "context": 47769
+     },
+     {
+      "in": 2,
+      "cw5": 7291,
+      "cw1h": 0,
+      "cr": 47579,
+      "out": 128000,
+      "think": 128000,
+      "tools": 0,
+      "time": "2026-12-08T21:00:47.657000+00:00",
+      "context": 182872
+     },
+     {
+      "in": 2,
+      "cw5": 54990,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 128000,
+      "think": 128000,
+      "tools": 0,
+      "time": "2026-12-08T21:17:42.664000+00:00",
+      "context": 182992
+     }
+    ]
+   },
+   "code": {
+    "files": 0,
+    "lines": 0,
+    "o200k_base": 0,
+    "cl100k_base": 0
+   },
+   "files_written": [],
+   "note": "looped: each reply was 128,000 tokens of thinking, hit the output cap and was thrown away, so the agent started over; stopped when the app's process exited, with nothing written"
+  },
+  {
+   "task": "Clinic app",
+   "side": "Laravel + Flutter",
+   "label": "Clinic app in Laravel + Flutter (control)",
+   "counted": true,
+   "usage": {
+    "calls": 41,
+    "tool_calls": 127,
+    "in": 82,
+    "cw5": 190428,
+    "cw1h": 0,
+    "cr": 4475934,
+    "out": 258080,
+    "think": 202667,
+    "cache_write": 190428,
+    "processed": 4924524,
+    "cost": 1976110,
+    "cost_output_share": 0.653,
+    "final_context": 190342,
+    "active_minutes": 34.3,
+    "paused_minutes": 0.0,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 45473,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 128000,
+      "think": 128000,
+      "tools": 0,
+      "time": "2026-12-09T06:37:47.388000+00:00",
+      "context": 173475
+     },
+     {
+      "in": 2,
+      "cw5": 14285,
+      "cw1h": 0,
+      "cr": 31266,
+      "out": 24529,
+      "think": 24374,
+      "tools": 2,
+      "time": "2026-12-09T06:41:22.772000+00:00",
+      "context": 70082
+     },
+     {
+      "in": 2,
+      "cw5": 29580,
+      "cw1h": 0,
+      "cr": 45551,
+      "out": 479,
+      "think": 70,
+      "tools": 2,
+      "time": "2026-12-09T06:41:24.889000+00:00",
+      "context": 75612
+     },
+     {
+      "in": 2,
+      "cw5": 640,
+      "cw1h": 0,
+      "cr": 75131,
+      "out": 1102,
+      "think": 99,
+      "tools": 3,
+      "time": "2026-12-09T06:41:29.312000+00:00",
+      "context": 76875
+     },
+     {
+      "in": 2,
+      "cw5": 1365,
+      "cw1h": 0,
+      "cr": 75771,
+      "out": 310,
+      "think": 8,
+      "tools": 1,
+      "time": "2026-12-09T06:41:37.007000+00:00",
+      "context": 77448
+     },
+     {
+      "in": 2,
+      "cw5": 378,
+      "cw1h": 0,
+      "cr": 77136,
+      "out": 1815,
+      "think": 95,
+      "tools": 4,
+      "time": "2026-12-09T06:41:40.528000+00:00",
+      "context": 79331
+     },
+     {
+      "in": 2,
+      "cw5": 2219,
+      "cw1h": 0,
+      "cr": 77514,
+      "out": 2654,
+      "think": 38,
+      "tools": 4,
+      "time": "2026-12-09T06:41:52.744000+00:00",
+      "context": 82389
+     },
+     {
+      "in": 2,
+      "cw5": 2992,
+      "cw1h": 0,
+      "cr": 79733,
+      "out": 1432,
+      "think": 206,
+      "tools": 2,
+      "time": "2026-12-09T06:42:12.375000+00:00",
+      "context": 84159
+     },
+     {
+      "in": 2,
+      "cw5": 1615,
+      "cw1h": 0,
+      "cr": 82725,
+      "out": 730,
+      "think": 155,
+      "tools": 1,
+      "time": "2026-12-09T06:42:22.781000+00:00",
+      "context": 85072
+     },
+     {
+      "in": 2,
+      "cw5": 804,
+      "cw1h": 0,
+      "cr": 84340,
+      "out": 340,
+      "think": 17,
+      "tools": 1,
+      "time": "2026-12-09T06:42:27.517000+00:00",
+      "context": 85486
+     },
+     {
+      "in": 2,
+      "cw5": 416,
+      "cw1h": 0,
+      "cr": 85144,
+      "out": 461,
+      "think": 159,
+      "tools": 1,
+      "time": "2026-12-09T06:42:31.670000+00:00",
+      "context": 86023
+     },
+     {
+      "in": 2,
+      "cw5": 540,
+      "cw1h": 0,
+      "cr": 85560,
+      "out": 2221,
+      "think": 1443,
+      "tools": 1,
+      "time": "2026-12-09T06:42:45.631000+00:00",
+      "context": 88323
+     },
+     {
+      "in": 2,
+      "cw5": 2284,
+      "cw1h": 0,
+      "cr": 86100,
+      "out": 1594,
+      "think": 538,
+      "tools": 3,
+      "time": "2026-12-09T06:42:55.556000+00:00",
+      "context": 89980
+     },
+     {
+      "in": 2,
+      "cw5": 1893,
+      "cw1h": 0,
+      "cr": 88384,
+      "out": 1939,
+      "think": 642,
+      "tools": 4,
+      "time": "2026-12-09T06:43:08.448000+00:00",
+      "context": 92218
+     },
+     {
+      "in": 2,
+      "cw5": 2303,
+      "cw1h": 0,
+      "cr": 90277,
+      "out": 1969,
+      "think": 1120,
+      "tools": 1,
+      "time": "2026-12-09T06:43:26.705000+00:00",
+      "context": 94551
+     },
+     {
+      "in": 2,
+      "cw5": 2034,
+      "cw1h": 0,
+      "cr": 92580,
+      "out": 4795,
+      "think": 2183,
+      "tools": 3,
+      "time": "2026-12-09T06:43:49.383000+00:00",
+      "context": 99411
+     },
+     {
+      "in": 2,
+      "cw5": 5089,
+      "cw1h": 0,
+      "cr": 94614,
+      "out": 1167,
+      "think": 531,
+      "tools": 1,
+      "time": "2026-12-09T06:44:11.581000+00:00",
+      "context": 100872
+     },
+     {
+      "in": 2,
+      "cw5": 1227,
+      "cw1h": 0,
+      "cr": 99703,
+      "out": 815,
+      "think": 13,
+      "tools": 3,
+      "time": "2026-12-09T06:44:16.612000+00:00",
+      "context": 101747
+     },
+     {
+      "in": 2,
+      "cw5": 1085,
+      "cw1h": 0,
+      "cr": 100930,
+      "out": 378,
+      "think": 219,
+      "tools": 1,
+      "time": "2026-12-09T06:44:24.154000+00:00",
+      "context": 102395
+     },
+     {
+      "in": 2,
+      "cw5": 453,
+      "cw1h": 0,
+      "cr": 102015,
+      "out": 8844,
+      "think": 6504,
+      "tools": 4,
+      "time": "2026-12-09T06:45:16.306000+00:00",
+      "context": 111314
+     },
+     {
+      "in": 2,
+      "cw5": 9247,
+      "cw1h": 0,
+      "cr": 102468,
+      "out": 1092,
+      "think": 10,
+      "tools": 1,
+      "time": "2026-12-09T06:45:32.154000+00:00",
+      "context": 112809
+     },
+     {
+      "in": 2,
+      "cw5": 1179,
+      "cw1h": 0,
+      "cr": 111715,
+      "out": 1488,
+      "think": 11,
+      "tools": 2,
+      "time": "2026-12-09T06:45:39.901000+00:00",
+      "context": 114384
+     },
+     {
+      "in": 2,
+      "cw5": 1691,
+      "cw1h": 0,
+      "cr": 112894,
+      "out": 2339,
+      "think": 10,
+      "tools": 4,
+      "time": "2026-12-09T06:45:50.181000+00:00",
+      "context": 116926
+     },
+     {
+      "in": 2,
+      "cw5": 2727,
+      "cw1h": 0,
+      "cr": 114585,
+      "out": 1595,
+      "think": 865,
+      "tools": 1,
+      "time": "2026-12-09T06:46:12.956000+00:00",
+      "context": 118909
+     },
+     {
+      "in": 2,
+      "cw5": 1666,
+      "cw1h": 0,
+      "cr": 117312,
+      "out": 15276,
+      "think": 14754,
+      "tools": 3,
+      "time": "2026-12-09T06:48:09.885000+00:00",
+      "context": 134256
+     },
+     {
+      "in": 2,
+      "cw5": 15536,
+      "cw1h": 0,
+      "cr": 118978,
+      "out": 1631,
+      "think": 0,
+      "tools": 1,
+      "time": "2026-12-09T06:48:23.832000+00:00",
+      "context": 136147
+     },
+     {
+      "in": 2,
+      "cw5": 1691,
+      "cw1h": 0,
+      "cr": 134514,
+      "out": 1995,
+      "think": 257,
+      "tools": 1,
+      "time": "2026-12-09T06:48:27.721000+00:00",
+      "context": 138202
+     },
+     {
+      "in": 2,
+      "cw5": 2055,
+      "cw1h": 0,
+      "cr": 136205,
+      "out": 1036,
+      "think": 214,
+      "tools": 1,
+      "time": "2026-12-09T06:48:41.605000+00:00",
+      "context": 139298
+     },
+     {
+      "in": 2,
+      "cw5": 1097,
+      "cw1h": 0,
+      "cr": 138260,
+      "out": 1493,
+      "think": 691,
+      "tools": 1,
+      "time": "2026-12-09T06:48:53.379000+00:00",
+      "context": 140852
+     },
+     {
+      "in": 2,
+      "cw5": 1557,
+      "cw1h": 0,
+      "cr": 139357,
+      "out": 1991,
+      "think": 44,
+      "tools": 1,
+      "time": "2026-12-09T06:48:59.799000+00:00",
+      "context": 142907
+     },
+     {
+      "in": 2,
+      "cw5": 2053,
+      "cw1h": 0,
+      "cr": 140914,
+      "out": 1222,
+      "think": 508,
+      "tools": 1,
+      "time": "2026-12-09T06:49:17.711000+00:00",
+      "context": 144191
+     },
+     {
+      "in": 2,
+      "cw5": 1282,
+      "cw1h": 0,
+      "cr": 142967,
+      "out": 1451,
+      "think": 9,
+      "tools": 1,
+      "time": "2026-12-09T06:49:23.395000+00:00",
+      "context": 145702
+     },
+     {
+      "in": 2,
+      "cw5": 1519,
+      "cw1h": 0,
+      "cr": 144249,
+      "out": 2853,
+      "think": 282,
+      "tools": 2,
+      "time": "2026-12-09T06:49:35.502000+00:00",
+      "context": 148623
+     },
+     {
+      "in": 2,
+      "cw5": 3033,
+      "cw1h": 0,
+      "cr": 145768,
+      "out": 1771,
+      "think": 276,
+      "tools": 1,
+      "time": "2026-12-09T06:49:54.826000+00:00",
+      "context": 150574
+     },
+     {
+      "in": 2,
+      "cw5": 1839,
+      "cw1h": 0,
+      "cr": 148801,
+      "out": 3001,
+      "think": 280,
+      "tools": 2,
+      "time": "2026-12-09T06:50:07.839000+00:00",
+      "context": 153643
+     },
+     {
+      "in": 2,
+      "cw5": 3177,
+      "cw1h": 0,
+      "cr": 150640,
+      "out": 6883,
+      "think": 4633,
+      "tools": 2,
+      "time": "2026-12-09T06:51:05.759000+00:00",
+      "context": 160702
+     },
+     {
+      "in": 2,
+      "cw5": 7053,
+      "cw1h": 0,
+      "cr": 153817,
+      "out": 3375,
+      "think": 3247,
+      "tools": 1,
+      "time": "2026-12-09T06:51:47.202000+00:00",
+      "context": 164247
+     },
+     {
+      "in": 2,
+      "cw5": 3426,
+      "cw1h": 0,
+      "cr": 160870,
+      "out": 3332,
+      "think": 68,
+      "tools": 25,
+      "time": "2026-12-09T06:51:49.493000+00:00",
+      "context": 167630
+     },
+     {
+      "in": 2,
+      "cw5": 5038,
+      "cw1h": 0,
+      "cr": 164296,
+      "out": 2816,
+      "think": 95,
+      "tools": 20,
+      "time": "2026-12-09T06:52:11.696000+00:00",
+      "context": 172152
+     },
+     {
+      "in": 2,
+      "cw5": 4182,
+      "cw1h": 0,
+      "cr": 169334,
+      "out": 1747,
+      "think": 0,
+      "tools": 14,
+      "time": "2026-12-09T06:52:30.344000+00:00",
+      "context": 175265
+     },
+     {
+      "in": 2,
+      "cw5": 2705,
+      "cw1h": 0,
+      "cr": 173516,
+      "out": 14119,
+      "think": 9999,
+      "tools": 0,
+      "time": "2026-12-09T06:54:00.723000+00:00",
+      "context": 190342
+     }
+    ]
+   },
+   "code": {
+    "files": 60,
+    "lines": 2621,
+    "o200k_base": 19192,
+    "cl100k_base": 18753
+   },
+   "files_written": [
+    "control/clinic/app/android/app/src/main/AndroidManifest.xml",
+    "control/clinic/app/ios/Runner/Info.plist",
+    "control/clinic/app/lib/api.dart",
+    "control/clinic/app/lib/main.dart",
+    "control/clinic/app/lib/models.dart",
+    "control/clinic/app/lib/providers.dart",
+    "control/clinic/app/lib/screens/appointments_screen.dart",
+    "control/clinic/app/lib/screens/booking_sheet.dart",
+    "control/clinic/app/lib/screens/doctor_screen.dart",
+    "control/clinic/app/lib/screens/doctors_screen.dart",
+    "control/clinic/app/lib/screens/login_screen.dart",
+    "control/clinic/app/lib/screens/register_screen.dart",
+    "control/clinic/app/lib/widgets.dart",
+    "control/clinic/app/pubspec.yaml",
+    "control/clinic/backend/.env.example",
+    "control/clinic/backend/app/Console/Commands/MarkNoShowAppointments.php",
+    "control/clinic/backend/app/Enums/AppointmentStatus.php",
+    "control/clinic/backend/app/Enums/Role.php",
+    "control/clinic/backend/app/Enums/Specialty.php",
+    "control/clinic/backend/app/Exceptions/ApiException.php",
+    "control/clinic/backend/app/Filament/Resources/Appointments/AppointmentResource.php",
+    "control/clinic/backend/app/Filament/Resources/Appointments/Pages/ListAppointments.php",
+    "control/clinic/backend/app/Filament/Resources/Doctors/DoctorResource.php",
+    "control/clinic/backend/app/Filament/Resources/Doctors/Pages/CreateDoctor.php",
+    "control/clinic/backend/app/Filament/Resources/Doctors/Pages/EditDoctor.php",
+    "control/clinic/backend/app/Filament/Resources/Doctors/Pages/ListDoctors.php",
+    "control/clinic/backend/app/Filament/Resources/Doctors/RelationManagers/SlotsRelationManager.php",
+    "control/clinic/backend/app/Filament/Resources/Users/Pages/CreateUser.php",
+    "control/clinic/backend/app/Filament/Resources/Users/Pages/EditUser.php",
+    "control/clinic/backend/app/Filament/Resources/Users/Pages/ListUsers.php",
+    "control/clinic/backend/app/Filament/Resources/Users/UserResource.php",
+    "control/clinic/backend/app/Http/Controllers/Api/V1/AppointmentController.php",
+    "control/clinic/backend/app/Http/Controllers/Api/V1/AuthController.php",
+    "control/clinic/backend/app/Http/Controllers/Api/V1/DoctorController.php",
+    "control/clinic/backend/app/Http/Middleware/EnsureUserIsActive.php",
+    "control/clinic/backend/app/Http/Requests/Api/V1/BookAppointmentRequest.php",
+    "control/clinic/backend/app/Http/Requests/Api/V1/LoginRequest.php",
+    "control/clinic/backend/app/Http/Requests/Api/V1/RegisterRequest.php",
+    "control/clinic/backend/app/Http/Resources/AppointmentResource.php",
+    "control/clinic/backend/app/Http/Resources/DoctorResource.php",
+    "control/clinic/backend/app/Http/Resources/SlotResource.php",
+    "control/clinic/backend/app/Http/Resources/UserResource.php",
+    "control/clinic/backend/app/Http/Responses/ApiResponse.php",
+    "control/clinic/backend/app/Listeners/RecordLastLogin.php",
+    "control/clinic/backend/app/Models/Appointment.php",
+    "control/clinic/backend/app/Models/Doctor.php",
+    "control/clinic/backend/app/Models/Slot.php",
+    "control/clinic/backend/app/Models/User.php",
+    "control/clinic/backend/app/Providers/Filament/AdminPanelProvider.php",
+    "control/clinic/backend/app/Services/BookingService.php",
+    "control/clinic/backend/app/Support/IraqiPhone.php",
+    "control/clinic/backend/bootstrap/app.php",
+    "control/clinic/backend/config/app.php",
+    "control/clinic/backend/database/migrations/2026_12_09_000001_add_clinic_fields_to_users_table.php",
+    "control/clinic/backend/database/migrations/2026_12_09_000002_create_doctors_table.php",
+    "control/clinic/backend/database/migrations/2026_12_09_000003_create_slots_table.php",
+    "control/clinic/backend/database/migrations/2026_12_09_000004_create_appointments_table.php",
+    "control/clinic/backend/database/seeders/DatabaseSeeder.php",
+    "control/clinic/backend/routes/api.php",
+    "control/clinic/backend/routes/console.php"
+   ],
+   "note": "the brief adds rule 6 (write each file as soon as it is worked out; a reply holds about 128,000 tokens)"
+  },
+  {
+   "task": "Trendify comments",
+   "side": "Laravel + Flutter",
+   "label": "Trendify comments in Laravel + Flutter (control)",
+   "counted": true,
+   "usage": {
+    "calls": 12,
+    "tool_calls": 15,
+    "in": 26,
+    "cw5": 284764,
+    "cw1h": 0,
+    "cr": 1485668,
+    "out": 163059,
+    "think": 141841,
+    "cache_write": 284764,
+    "processed": 1933517,
+    "cost": 1319843,
+    "cost_output_share": 0.618,
+    "final_context": 232882,
+    "active_minutes": 21.3,
+    "paused_minutes": 0.0,
+    "per_call": [
+     {
+      "in": 2,
+      "cw5": 47666,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 188,
+      "think": 19,
+      "tools": 2,
+      "time": "2026-12-09T06:20:14.234000+00:00",
+      "context": 47856
+     },
+     {
+      "in": 2,
+      "cw5": 7291,
+      "cw1h": 0,
+      "cr": 47666,
+      "out": 74742,
+      "think": 73977,
+      "tools": 1,
+      "time": "2026-12-09T06:30:16.441000+00:00",
+      "context": 129701
+     },
+     {
+      "in": 2,
+      "cw5": 129781,
+      "cw1h": 0,
+      "cr": 0,
+      "out": 1252,
+      "think": 10,
+      "tools": 2,
+      "time": "2026-12-09T06:30:22.484000+00:00",
+      "context": 131035
+     },
+     {
+      "in": 2,
+      "cw5": 1429,
+      "cw1h": 0,
+      "cr": 129781,
+      "out": 693,
+      "think": 11,
+      "tools": 1,
+      "time": "2026-12-09T06:30:31.485000+00:00",
+      "context": 131905
+     },
+     {
+      "in": 2,
+      "cw5": 766,
+      "cw1h": 0,
+      "cr": 131210,
+      "out": 9425,
+      "think": 5834,
+      "tools": 1,
+      "time": "2026-12-09T06:31:18.086000+00:00",
+      "context": 141403
+     },
+     {
+      "in": 2,
+      "cw5": 9504,
+      "cw1h": 0,
+      "cr": 131976,
+      "out": 458,
+      "think": 13,
+      "tools": 1,
+      "time": "2026-12-09T06:31:41.781000+00:00",
+      "context": 141940
+     },
+     {
+      "in": 2,
+      "cw5": 521,
+      "cw1h": 0,
+      "cr": 141480,
+      "out": 16501,
+      "think": 15934,
+      "tools": 1,
+      "time": "2026-12-09T06:33:43.350000+00:00",
+      "context": 158504
+     },
+     {
+      "in": 2,
+      "cw5": 16566,
+      "cw1h": 0,
+      "cr": 142001,
+      "out": 20460,
+      "think": 13293,
+      "tools": 1,
+      "time": "2026-12-09T06:35:25.089000+00:00",
+      "context": 179029
+     },
+     {
+      "in": 2,
+      "cw5": 20533,
+      "cw1h": 0,
+      "cr": 158567,
+      "out": 13195,
+      "think": 12987,
+      "tools": 2,
+      "time": "2026-12-09T06:38:00.878000+00:00",
+      "context": 192297
+     },
+     {
+      "in": 2,
+      "cw5": 25230,
+      "cw1h": 0,
+      "cr": 179100,
+      "out": 12874,
+      "think": 12586,
+      "tools": 3,
+      "time": "2026-12-09T06:39:45.889000+00:00",
+      "context": 217206
+     },
+     {
+      "in": 2,
+      "cw5": 15227,
+      "cw1h": 0,
+      "cr": 204330,
+      "out": 10200,
+      "think": 7177,
+      "tools": 0,
+      "time": "2026-12-09T06:40:55.927000+00:00",
+      "context": 229759
+     },
+     {
+      "in": 4,
+      "cw5": 10250,
+      "cw1h": 0,
+      "cr": 219557,
+      "out": 3071,
+      "think": 0,
+      "tools": 0,
+      "time": "2026-12-09T06:41:33.625000+00:00",
+      "context": 232882
+     }
+    ]
+   },
+   "code": {
+    "files": 8,
+    "lines": 907,
+    "o200k_base": 8320,
+    "cl100k_base": 8151
+   },
+   "files_written": [
+    "control/trendify-comments/app/lib/core/models.dart",
+    "control/trendify-comments/app/lib/features/comments/comment_sheet.dart",
+    "control/trendify-comments/backend/app/Http/Controllers/Api/V1/CommentController.php",
+    "control/trendify-comments/backend/app/Http/Resources/CommentResource.php",
+    "control/trendify-comments/backend/app/Models/Comment.php",
+    "control/trendify-comments/backend/app/Models/Video.php",
+    "control/trendify-comments/backend/database/migrations/2026_12_09_000000_create_comments_tables.php",
+    "control/trendify-comments/backend/routes/api.php"
+   ],
+   "note": "the brief adds rule 6 (write each file as soon as it is worked out; a reply holds about 128,000 tokens)"
+  }
+ ],
+ "summary": [
+  {
+   "task": "Clinic app",
+   "cost": {
+    "x": 950143,
+    "lf": 1976110,
+    "ratio": 2.08
+   },
+   "out": {
+    "x": 113309,
+    "lf": 258080,
+    "ratio": 2.28
+   },
+   "code": {
+    "x": 2070,
+    "lf": 19192,
+    "ratio": 9.27
+   }
+  },
+  {
+   "task": "Trendify comments",
+   "cost": {
+    "x": 1053977,
+    "lf": 1319843,
+    "ratio": 1.25
+   },
+   "out": {
+    "x": 140042,
+    "lf": 163059,
+    "ratio": 1.16
+   },
+   "code": {
+    "x": 2684,
+    "lf": 8320,
+    "ratio": 3.1
+   }
+  }
+ ],
+ "totals": {
+  "x": {
+   "cost": 2004120,
+   "out": 253351,
+   "code": 4754
+  },
+  "lf": {
+   "cost": 3295953,
+   "out": 421139,
+   "code": 27512
+  }
+ }
+}

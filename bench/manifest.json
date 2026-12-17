@@ -1,0 +1,145 @@
+{
+  "roots": {
+    "Q": "C:/Users/a/Documents/mnt/i/dev/coding/web/backend/php/frameworks/laravel/projects/ai_quiz",
+    "T": "C:/Users/a/Documents/mnt/i/dev/coding/fullstack/trendify",
+    "X": "C:/Users/a/Music/x-lang/samples"
+  },
+  "spec": "C:/Users/a/Music/x-lang/docs/SPEC.md",
+  "slices": [
+    {
+      "id": "S1",
+      "name": "Accounts, sign-in, profile and daily AI limits (AI quiz)",
+      "baseline": [
+        {"path": "Q/app/Http/Controllers/Api/V1/AuthController.php"},
+        {"path": "Q/app/Http/Controllers/Api/V1/ProfileController.php"},
+        {"path": "Q/app/Http/Controllers/Api/V1/ApiController.php"},
+        {"path": "Q/app/Http/Requests/Api/RegisterRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/LoginRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/UpdateProfileRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/ChangePasswordRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/DeleteAccountRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/StageBranch.php"},
+        {"path": "Q/app/Http/Resources/UserResource.php"},
+        {"path": "Q/app/Http/Middleware/EnsureUserIsActive.php"},
+        {"path": "Q/app/Models/User.php"},
+        {"path": "Q/app/Models/UserDailyUsage.php"},
+        {"path": "Q/app/Rules/IraqiPhoneRule.php"},
+        {"path": "Q/app/Support/IraqiPhone.php"},
+        {"path": "Q/app/Enums/UserRole.php"},
+        {"path": "Q/app/Enums/Concerns/EnumHelpers.php"},
+        {"path": "Q/app/Http/Responses/ApiResponse.php"},
+        {"path": "Q/app/Exceptions/ApiException.php"},
+        {"path": "Q/app/Exceptions/ApiExceptionRenderer.php"},
+        {"path": "Q/app/Services/Usage/UsageLimiter.php"},
+        {"path": "Q/app/Enums/AiFeature.php"},
+        {"path": "Q/app/Providers/AppServiceProvider.php"},
+        {"path": "Q/bootstrap/app.php"},
+        {"path": "Q/database/migrations/2026_11_28_110003_create_ai_usage_tables.php"},
+        {"path": "Q/database/migrations/0001_01_01_000000_create_users_table.php", "lines": "15-32", "note": "users table only"},
+        {"path": "Q/routes/api.php", "lines": "1-7,9-10,12-47,49-62,64-67", "note": "without the predictions and stats routes and their imports"}
+      ],
+      "x": [{"path": "X/quiz/src/app.x"}, {"path": "X/quiz/src/accounts.x"}]
+    },
+    {
+      "id": "S2",
+      "name": "Catalog, questions, bookmarks and AI explanations (AI quiz)",
+      "baseline": [
+        {"path": "Q/app/Http/Controllers/Api/V1/CatalogController.php"},
+        {"path": "Q/app/Http/Controllers/Api/V1/QuestionController.php"},
+        {"path": "Q/app/Http/Controllers/Api/V1/BookmarkController.php"},
+        {"path": "Q/app/Http/Requests/Api/QuestionIndexRequest.php"},
+        {"path": "Q/app/Http/Resources/QuestionResource.php"},
+        {"path": "Q/app/Http/Resources/SubjectResource.php"},
+        {"path": "Q/app/Http/Resources/StageResource.php"},
+        {"path": "Q/app/Http/Resources/ChapterResource.php"},
+        {"path": "Q/app/Models/Subject.php"},
+        {"path": "Q/app/Models/Question.php"},
+        {"path": "Q/app/Models/Chapter.php"},
+        {"path": "Q/app/Models/Stage.php"},
+        {"path": "Q/app/Models/Branch.php"},
+        {"path": "Q/app/Enums/ExamRound.php"},
+        {"path": "Q/app/Enums/QuestionType.php"},
+        {"path": "Q/app/Enums/QuestionOrigin.php"},
+        {"path": "Q/app/Enums/QuestionStatus.php"},
+        {"path": "Q/app/Enums/Difficulty.php"},
+        {"path": "Q/app/Services/Practice/QuestionExplainer.php"},
+        {"path": "Q/database/migrations/0001_01_01_000000_create_catalog_tables.php"},
+        {"path": "Q/database/migrations/2026_11_28_110000_create_content_tables.php", "lines": "53-69,129-162", "note": "chapters and questions tables"},
+        {"path": "Q/database/migrations/2026_11_28_110001_create_practice_tables.php", "lines": "67-74", "note": "bookmarks table"}
+      ],
+      "x": [{"path": "X/quiz/src/catalog.x"}]
+    },
+    {
+      "id": "S3",
+      "name": "Practice sessions, question picking and AI grading (AI quiz)",
+      "baseline": [
+        {"path": "Q/app/Http/Controllers/Api/V1/PracticeController.php"},
+        {"path": "Q/app/Http/Controllers/Api/V1/FileController.php"},
+        {"path": "Q/app/Http/Requests/Api/StartPracticeRequest.php"},
+        {"path": "Q/app/Http/Requests/Api/SubmitPracticeRequest.php"},
+        {"path": "Q/app/Http/Resources/PracticeSessionResource.php"},
+        {"path": "Q/app/Http/Resources/PracticeItemResource.php"},
+        {"path": "Q/app/Services/Practice/PracticeService.php"},
+        {"path": "Q/app/Services/Practice/QuestionPicker.php"},
+        {"path": "Q/app/Services/Practice/SessionScorer.php"},
+        {"path": "Q/app/Services/Practice/AnswerGrader.php"},
+        {"path": "Q/app/Jobs/GradePracticeSessionJob.php"},
+        {"path": "Q/app/Models/PracticeSession.php"},
+        {"path": "Q/app/Models/PracticeAnswer.php"},
+        {"path": "Q/app/Models/PracticeSessionFile.php"},
+        {"path": "Q/app/Enums/PracticeMode.php"},
+        {"path": "Q/app/Enums/PracticeStatus.php"},
+        {"path": "Q/app/Enums/PracticeSource.php"},
+        {"path": "Q/app/Enums/PracticeQuestionType.php"},
+        {"path": "Q/app/Enums/Verdict.php"},
+        {"path": "Q/database/migrations/2026_11_28_110001_create_practice_tables.php", "lines": "11-65", "note": "practice tables"},
+        {"path": "Q/app/Services/Bank/QuestionNormalizer.php", "lines": "140-157", "note": "trueFalse only"}
+      ],
+      "x": [{"path": "X/quiz/src/practice.x"}]
+    },
+    {
+      "id": "S4",
+      "name": "Admin panel: subjects with chapters, users (AI quiz, Filament)",
+      "baseline": [
+        {"path": "Q/app/Providers/Filament/AdminPanelProvider.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/SubjectResource.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/Schemas/SubjectForm.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/Tables/SubjectsTable.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/RelationManagers/ChaptersRelationManager.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/Pages/CreateSubject.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/Pages/EditSubject.php"},
+        {"path": "Q/app/Filament/Resources/Subjects/Pages/ListSubjects.php"},
+        {"path": "Q/app/Filament/Resources/Users/UserResource.php"},
+        {"path": "Q/app/Filament/Resources/Users/Schemas/UserForm.php"},
+        {"path": "Q/app/Filament/Resources/Users/Tables/UsersTable.php"},
+        {"path": "Q/app/Filament/Resources/Users/Pages/CreateUser.php"},
+        {"path": "Q/app/Filament/Resources/Users/Pages/EditUser.php"},
+        {"path": "Q/app/Filament/Resources/Users/Pages/ListUsers.php"}
+      ],
+      "x": [{"path": "X/quiz/src/admin.x"}]
+    },
+    {
+      "id": "S5",
+      "name": "Comments: API and the app's comment sheet (Trendify, Laravel + Flutter)",
+      "baseline": [
+        {"path": "T/backend/app/Http/Controllers/Api/V1/CommentController.php", "part": "backend"},
+        {"path": "T/backend/app/Http/Resources/CommentResource.php", "part": "backend"},
+        {"path": "T/backend/app/Models/Comment.php", "part": "backend"},
+        {"path": "T/backend/database/migrations/2026_10_15_200003_create_engagement_and_trending_tables.php", "lines": "20-45", "note": "comments and comment_thunders tables", "part": "backend"},
+        {"path": "T/backend/routes/api.php", "lines": "64-65,164-168,222", "note": "the comment routes", "part": "backend"},
+        {"path": "T/mobile/lib/features/feed/comments_sheet.dart", "part": "app"},
+        {"path": "T/mobile/lib/core/models.dart", "lines": "341-371", "note": "the Comment class", "part": "app"}
+      ],
+      "x": [
+        {"path": "X/trendify/src/comments.x", "lines": "1-133", "part": "backend"},
+        {"path": "X/trendify/src/comments.x", "lines": "134-293", "part": "app"}
+      ]
+    }
+  ],
+  "x_support": [
+    {"path": "X/quiz/src/config.x", "note": "mirrors config/ai.php and config/auth.php, left out of the Laravel count"},
+    {"path": "X/quiz/src/externs.x", "note": "declares generic code left out on both sides"},
+    {"path": "X/trendify/src/app.x", "note": "the app settings the comment slice uses"},
+    {"path": "X/trendify/src/externs.x", "note": "declares generic code left out on both sides"}
+  ]
+}

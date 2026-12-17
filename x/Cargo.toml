@@ -1,0 +1,23 @@
+[package]
+name = "x"
+version = "0.1.0"
+edition = "2021"
+description = "The X language tool: check, run, test and build X apps"
+
+[dependencies]
+rusqlite = { version = "0.32", features = ["bundled", "functions"] }
+tiny_http = "0.12"
+serde_json = { version = "1", features = ["preserve_order"] }
+bcrypt = "0.15"
+sha2 = "0.10"
+base64 = "0.22"
+regex = "1"
+getrandom = "0.2"
+indexmap = "2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "unwind"
+strip = true

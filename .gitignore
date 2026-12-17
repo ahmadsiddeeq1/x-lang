@@ -1,0 +1,18 @@
+# Build output
+/x/target/
+/x/tools/*.exe
+/x/tools/*.pdb
+dist/
+
+# App data made by x run and x test
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+storage/
+
+# Phase 0 benchmark environment (bench/README: rebuild with python -m venv)
+/bench/.venv/
+/bench/.tiktoken-cache/
+__pycache__/
+*.pyc
